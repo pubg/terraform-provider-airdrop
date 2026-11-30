@@ -1,3 +1,2 @@
 ## Changelog   
-* cb566c6341710b2a80efd40d502c0aeb6af0f4ff feat: ephemeral airdrop_secretreveal 추가 (!14)   
-* d3b51447e78096968a3079b9bc45780d982aa743 feat: [PDO-1311] Stack을 관리하는 airdrop_stack resource 추가 (!9)
+* 75438a978ec77f7eeef83d9fd6f85c67f981bced feat: Terraform 밖에서 provider 를 띄우는 reattach 설정 파일 모드 추가 (!15)
