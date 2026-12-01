@@ -1,2 +1,2 @@
 ## Changelog   
-* 75438a978ec77f7eeef83d9fd6f85c67f981bced feat: Terraform 밖에서 provider 를 띄우는 reattach 설정 파일 모드 추가 (!15)
+* 6979e98a8d7b6c304b6d513faaa6312ddac0fac4 fix: provider 로그에서 token 과 resource 내용 제외 (!16)
