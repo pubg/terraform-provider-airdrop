@@ -1,2 +1,2 @@
 ## Changelog   
-* 6979e98a8d7b6c304b6d513faaa6312ddac0fac4 fix: provider 로그에서 token 과 resource 내용 제외 (!16)
+* c97f95c437ba3b785c2d12d1ff616e6bb57a6f97 fix(deps): update Go modules for security fixes (!17)
